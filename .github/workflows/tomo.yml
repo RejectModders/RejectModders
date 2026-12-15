@@ -1,0 +1,20 @@
+name: tomo
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: knowprasad/YourTomo@988c75ee4f1ad5374d3ca692db4b307761776067 # v1.3.0
+        with:
+          username: RejectModders
+          timezone-offset-minutes: "-360"

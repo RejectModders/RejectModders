@@ -1,35 +1,77 @@
 <div align="center">
 
-![RejectModders](https://capsule-render.vercel.app/api?type=waving&color=5865f2&height=200&section=header&text=RejectModders&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20Security%20%7C%20Programming%20%7C%20System%20Ops&descAlignY=60&descAlign=50)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:5865f2,100:7c3aed&section=header&text=RejectModders&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20Security%20%7C%20Programming%20%7C%20System%20Ops&descSize=18&descAlignY=60" alt="RejectModders" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&pause=1200&color=5865f2&center=true&vCenter=true&random=false&width=620&height=50&lines=Cybersecurity+dev+from+Missouri;Building+VulnRadar%2C+845%2B+checks+and+counting;Running+WSLATL%2C+hosting+that+picks+up;Always+breaking+and+fixing+things" alt="Cybersecurity dev from Missouri, building VulnRadar, running WSLATL" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&pause=1200&color=5865f2&center=true&vCenter=true&random=false&width=640&height=50&lines=Cybersecurity+Dev+from+Missouri;Systems+%26+Security+Tooling;Python+%7C+C+%7C+C%2B%2B+%7C+TypeScript;VulnRadar%3A+845%2B+checks+and+counting;Always+Breaking+%26+Fixing+Things" alt="Cybersecurity Dev from Missouri" />
 
 <br/>
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/28RuT8WsKT)
-[![rejectmodders.dev](https://img.shields.io/badge/rejectmodders.dev-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://rejectmodders.dev)
-[![VulnRadar](https://img.shields.io/badge/VulnRadar-e63946?style=for-the-badge&logo=shield&logoColor=white)](https://vulnradar.dev)
-[![WSLATL](https://img.shields.io/badge/WSLATL-0ea5e9?style=for-the-badge&logo=serverfault&logoColor=white)](https://wslatl.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RejectModders)
+<a href="https://vulnradar.dev/discord"><img src="https://img.shields.io/badge/VulnRadar%20Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="VulnRadar Discord"></a>
+<a href="https://wslatl.com/discord"><img src="https://img.shields.io/badge/WSLATL%20Discord-join-0ea5e9?style=for-the-badge&logo=discord&logoColor=white" alt="WSLATL Discord"></a>
+<a href="https://rejectmodders.dev"><img src="https://img.shields.io/badge/rejectmodders.dev-open%20the%20OS-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://vulnradar.dev"><img src="https://img.shields.io/badge/VulnRadar-scan%20a%20site-e63946?style=for-the-badge&logo=hackerone&logoColor=white" alt="VulnRadar"></a>
+<a href="https://wslatl.com"><img src="https://img.shields.io/badge/WSLATL-hosting-0ea5e9?style=for-the-badge&logo=serverfault&logoColor=white" alt="WSLATL"></a>
+<a href="https://github.com/RejectModders"><img src="https://img.shields.io/badge/GitHub-RejectModders-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 <img src="https://komarev.com/ghpvc/?username=RejectModders&label=Profile%20Views&color=5865f2&style=flat&base=4629" alt="Profile views" />
 
+<br/>
+
+<a href="https://vulnradar.dev"><img src="https://img.shields.io/website?url=https%3A%2F%2Fvulnradar.dev&style=flat-square&up_message=online&down_message=down&label=vulnradar.dev&up_color=3ddc97" alt="vulnradar.dev status"></a>
+<a href="https://wslatl.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fwslatl.com&style=flat-square&up_message=online&down_message=down&label=wslatl.com&up_color=3ddc97" alt="wslatl.com status"></a>
+<a href="https://rejectmodders.dev"><img src="https://img.shields.io/website?url=https%3A%2F%2Frejectmodders.dev&style=flat-square&up_message=online&down_message=down&label=rejectmodders.dev&up_color=3ddc97" alt="rejectmodders.dev status"></a>
+<a href="https://pypi.org/project/vulnradar/"><img src="https://img.shields.io/pypi/v/vulnradar?style=flat-square&color=5865f2&label=PyPI" alt="PyPI version"></a>
+<a href="https://www.npmjs.com/package/vulnradar"><img src="https://img.shields.io/npm/v/vulnradar?style=flat-square&color=cb3837&label=npm" alt="npm version"></a>
+<a href="https://github.com/VulnRadar/vulnradar.dev"><img src="https://img.shields.io/github/stars/VulnRadar/vulnradar.dev?style=flat-square&color=ffd60a&logo=github" alt="VulnRadar stars"></a>
+
 </div>
 
-## About
+## About Me
 
-Cybersecurity-focused dev from Missouri. I build security tools, run a hosting company, and care a lot about why things break and what keeps them up. Coding since 2020, Linux daily, always in a terminal.
+Cybersecurity-focused dev from Missouri. I build things I actually care about: security tools, a hosting company, and a desktop that runs in a browser tab. I started coding in 2020. I use Linux daily, live in the terminal, and care about uptime, monitoring, and infra that actually makes sense.
 
-I write the scanner, the CLI, the browser extension and the SDK that make up **VulnRadar**, and I run **WSLATL**, where I get to put the uptime part into practice. This README is the short version; the long one is at **[rejectmodders.dev](https://rejectmodders.dev)**, which is a whole desktop OS in your browser.
+> I spend way too much time watching cop videos
 
-> I spend way too much time watching cop videos 🚓
+```text
+reject@modders ~ $ whoami
+
+ ____  __  __
+|  _ \|  \/  |
+| |_) | |\/| |
+|  _ <| |  | |
+|_| \_\_|  |_|
+
+RejectModders
+-------------
+Role      cybersecurity dev
+Location  Missouri, USA
+Coding    since 2020, Linux daily
+Runs      VulnRadar, WSLATL
+Site      rejectmodders.dev
+Hobby     cop videos
+```
 
 <div align="center">
 
-<a href="https://discord.com/users/418941954252996609"><img src="https://lanyard.cnrad.dev/api/418941954252996609?bg=1f1f1f&borderRadius=8px&idleMessage=Probably%20breaking%20or%20fixing%20something..." alt="Discord status" width="400"></a>
-<a href="https://wakatime.com/@RejectModders"><img src="https://github-readme-stats.vercel.app/api/wakatime?username=RejectModders&layout=compact&langs_count=6&hide_progress=true&theme=tokyonight&border_color=5865f2&border_radius=10&custom_title=Weekly%20Coding%20Activity" alt="Weekly coding activity from WakaTime" width="400"></a>
+<a href="https://discord.com/users/418941954252996609"><img src="https://lanyard.cnrad.dev/api/418941954252996609?bg=0d1117&borderRadius=10px&idleMessage=Probably%20breaking%20or%20fixing%20something..." alt="Discord status" width="400"></a>
+<a href="https://wakatime.com/@RejectModders"><img src="https://github-readme-stats.vercel.app/api/wakatime?username=RejectModders&layout=compact&langs_count=6&hide_progress=true&theme=tokyonight&border_color=5865f2&border_radius=10&custom_title=Weekly%20Coding%20Activity" alt="Weekly coding activity" width="400"></a>
 
 </div>
+
+## Lately
+
+<!-- lately:start -->
+| Date | Release |
+|---|---|
+| 2026-12-12 | [Python SDK 3.0.0](https://github.com/VulnRadar/Python-SDK/releases/tag/v3.0.0) |
+| 2026-12-12 | [VulnRadar 3.9.5](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v3.9.5) |
+| 2026-12-12 | [ModMail bot 1.0.4](https://github.com/VulnRadar/ModMail-Bot/releases/tag/v1.0.4) |
+| 2026-12-07 | [rejectmodders.dev 2.2.0](https://github.com/RejectModders/rejectmodders.dev/releases/tag/v2.2.0) |
+| 2026-12-06 | [rejectmodders.dev 2.1.1](https://github.com/RejectModders/rejectmodders.dev/releases/tag/v2.1.1) |
+| 2026-11-30 | [rejectmodders.dev 2.1.0](https://github.com/RejectModders/rejectmodders.dev/releases/tag/v2.1.0) |
+| 2026-11-30 | [ModMail bot 1.0.3](https://github.com/VulnRadar/ModMail-Bot/releases/tag/v1.0.3) |
+| 2026-11-30 | [Browser extension 0.2.5](https://github.com/VulnRadar/vulnradar-extension/releases/tag/v0.2.5) |
+<!-- lately:end -->
 
 ## Featured projects
 
@@ -44,86 +86,174 @@ I write the scanner, the CLI, the browser extension and the SDK that make up **V
 
 </div>
 
+```text
+~/ecosystem
+├── vulnradar        845+ checks
+│   ├── scanner      vulnradar.dev
+│   ├── cli          npx vulnradar
+│   ├── extension    Chrome, Firefox
+│   ├── python-sdk   pip install vulnradar
+│   └── modmail-bot  support tickets
+├── wslatl           hosting company
+│   ├── status       status.wslatl.com
+│   └── knowledge    knowledge.wslatl.com
+└── rejectmodders.dev
+    └── desktop OS   in the browser
+```
+
 ## VulnRadar
 
-An open-source web vulnerability scanner I built because nothing else did exactly what I wanted. Paste a URL and get **845+ deterministic checks** across 18 categories back, each with the evidence behind it, a finding ID that stays the same between runs, and the config line that fixes it. GPL-3.0, self-hostable, no telemetry.
-
-| Piece | What it does |
-|---|---|
-| **[The scanner](https://github.com/VulnRadar/vulnradar.dev)** | Hosted at [vulnradar.dev](https://vulnradar.dev), try it with no account at [/demo](https://vulnradar.dev/demo), or self-host it with Docker |
-| **[CLI](https://github.com/VulnRadar/vulnradar-cli)** | `npx vulnradar scan <url> --max-high 0` fails your CI when findings cross a threshold |
-| **[Browser extension](https://github.com/VulnRadar/vulnradar-extension)** | Scan the tab you are on, for [Chrome](https://chromewebstore.google.com/detail/nbmifpplhhejdfokaglpomdnbaifngfj) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/vulnradar-website-scanner/) |
-| **[Python SDK](https://github.com/VulnRadar/Python-SDK)** | `pip install vulnradar`, typed results for the API, on [PyPI](https://pypi.org/project/vulnradar/) |
-| **[ModMail bot](https://github.com/VulnRadar/ModMail-Bot)** | The Discord support bot, with a [ticket dashboard](https://modmail.vulnradar.dev) |
+Security scanner I built because nothing else did exactly what I wanted. Paste a URL, get **845+ deterministic checks** across 18 categories, each with the evidence behind it and the config line that fixes it. Open source (GPL-3.0), self-hostable, no telemetry. If you can't read the code, why would you trust it?
 
 ```bash
-npx vulnradar scan https://your-staging-url.com --max-high 0
+npx vulnradar scan https://your-staging-url.com --max-high 0   # fail CI on findings
+pip install vulnradar                                          # script it
 ```
 
-```python
-from vulnradar import VulnRadar
-
-client = VulnRadar()  # reads VULNRADAR_TOKEN
-result = client.scan("https://example.com")
-print(result.summary.total, "findings")
-```
-
-**[vulnradar.dev](https://vulnradar.dev)** &nbsp;|&nbsp; **[Docs](https://vulnradar.dev/docs)** &nbsp;|&nbsp; **[GitHub org](https://github.com/VulnRadar)**
+| Piece | Where |
+|---|---|
+| **Scanner** | [vulnradar.dev](https://vulnradar.dev), try it at [/demo](https://vulnradar.dev/demo) with no account |
+| **CLI** | [vulnradar-cli](https://github.com/VulnRadar/vulnradar-cli), `npx vulnradar` |
+| **Extension** | [Chrome](https://chromewebstore.google.com/detail/nbmifpplhhejdfokaglpomdnbaifngfj) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/vulnradar-website-scanner/) |
+| **Python SDK** | [Python-SDK](https://github.com/VulnRadar/Python-SDK), on [PyPI](https://pypi.org/project/vulnradar/) |
+| **ModMail bot** | [ModMail-Bot](https://github.com/VulnRadar/ModMail-Bot) and its [dashboard](https://modmail.vulnradar.dev) |
 
 ## WSLATL
 
-I run **[WSLATL](https://wslatl.com)**, a small Missouri hosting company with every price published: VPS, game servers, dedicated servers and web hosting. New accounts are reviewed by a person, and support picks up.
+I run **[WSLATL](https://wslatl.com)**, a small Missouri hosting company with every price published: VPS, game servers, dedicated servers and web hosting. New accounts are reviewed by a person, and support picks up. [Status](https://status.wslatl.com) and [knowledge base](https://knowledge.wslatl.com) are public.
 
-[wslatl.com](https://wslatl.com) &nbsp;|&nbsp; [status.wslatl.com](https://status.wslatl.com) &nbsp;|&nbsp; [knowledge.wslatl.com](https://knowledge.wslatl.com) &nbsp;|&nbsp; [github.com/wslatl](https://github.com/wslatl)
+## Personal Site
 
-## rejectmodders.dev
+**[rejectmodders.dev](https://rejectmodders.dev)** is a desktop operating system in the browser: windows, apps, a terminal, a gallery, and a phone and tablet shell of its own. Next.js and TypeScript, open source, and the server updates itself from signed releases only. [Source](https://github.com/RejectModders/rejectmodders.dev).
 
-My site is a desktop operating system in the browser: windows, apps, a terminal, a gallery, and a phone and tablet shell of its own. It is Next.js and TypeScript, and the server updates itself from signed releases only. The whole thing is open source.
+## Focus
 
-**[Open it](https://rejectmodders.dev)** &nbsp;|&nbsp; **[Source](https://github.com/RejectModders/rejectmodders.dev)**
+| | |
+|---|---|
+| **Cybersecurity** | Networking, traffic analysis, segmentation, hardening, monitoring and alerting |
+| **Programming** | Python for tooling and automation, C/C++/C# for low-level work, JS/TS for web |
+| **System Ops** | Linux as a daily driver, Docker, CI/CD, scripting to keep infra repeatable |
+| **Learning** | Advanced networking, system architecture |
 
-## Self-hosting
-
-I like running my own things. VulnRadar ships as a Docker image with its own Postgres, the site runs on my own server behind Cloudflare, and WSLATL is the same habit turned into a company. Linux, Docker, monitoring and boring, repeatable infrastructure are the parts I enjoy most.
-
-## Now
-
-- Shipping VulnRadar: more checks, better evidence, and the CLI, extension and SDK kept in step with it.
-- Keeping WSLATL fast and honest: status page, knowledge base, real people answering.
-- Making rejectmodders.dev safe to run unattended: signed releases, an audit before every release, a rollback when an update fails.
-- Learning: advanced networking and system architecture.
-
-## Stack
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,nodejs,nextjs,react,tailwind,postgres,docker,linux,githubactions,cloudflare&perline=6" alt="TypeScript, JavaScript, Python, Node.js, Next.js, React, Tailwind, PostgreSQL, Docker, Linux, GitHub Actions, Cloudflare" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,ts,js,html,css,react,nextjs,nodejs,fastapi,postgres,sqlite,mongodb,redis,docker,git,linux,githubactions,cloudflare&perline=7" alt="Python, C, C++, C#, TypeScript, JavaScript, HTML, CSS, React, Next.js, Node.js, FastAPI, PostgreSQL, SQLite, MongoDB, Redis, Docker, Git, Linux, GitHub Actions, Cloudflare" />
 
 </div>
 
-## Activity
+<details>
+<summary><b>Full breakdown</b></summary>
+<br/>
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+**Frameworks and libraries**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Tools and platforms**
+
+![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
+![Rider](https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white)
+
+</details>
+
+## Developer Profile
+
+```python
+from datetime import datetime
+
+
+class Developer:
+    def __init__(self) -> None:
+        self.name         = "RejectModders"
+        self.role         = "Cybersecurity Dev | Systems | Tooling"
+        self.location     = "Missouri, USA"
+        self.site         = "https://rejectmodders.dev"
+        self.projects     = {
+            "VulnRadar": "https://vulnradar.dev",
+            "WSLATL":    "https://wslatl.com",
+        }
+        self.stack        = ["Python", "C", "C++", "C#", "TypeScript", "Bash"]
+        self.learning     = ["Advanced Networking", "System Architecture"]
+        self.coding_since = 2020
+        self.experience   = datetime.now().year - self.coding_since
+        self.fun_fact     = "I spend way too much time watching cop videos"
+
+    def current_focus(self) -> list[str]:
+        return [
+            "Building VulnRadar into a serious security tool",
+            "Running WSLATL and keeping it up",
+            "Deepening networking and Linux skills",
+            "Hardening and monitoring real infrastructure",
+        ]
+
+
+reject = Developer()
+```
+
+## GitHub Stats
 
 <div align="center">
 
-<a href="https://github.com/RejectModders"><img src="https://github-readme-stats.vercel.app/api?username=RejectModders&show_icons=true&theme=tokyonight&border_color=5865f2&border_radius=10" alt="GitHub stats" width="400"></a>
+<img src="https://github-readme-stats.vercel.app/api?username=RejectModders&show_icons=true&theme=tokyonight&border_color=5865f2&border_radius=10" alt="GitHub stats" width="400">
 <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=RejectModders&theme=tokyonight&border_radius=10&stroke=5865f2" alt="GitHub streak" width="400"></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RejectModders/RejectModders/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RejectModders/RejectModders/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/RejectModders/RejectModders/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%"></picture>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RejectModders&theme=tokyonight&utcOffset=-6" alt="When I commit, by hour of the day" width="400">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RejectModders&theme=tokyonight" alt="Languages by commits" width="400">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RejectModders/RejectModders/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/RejectModders/RejectModders/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%"></picture>
 
 </div>
 
-## Currently playing
+<details>
+<summary><b>Where I live</b></summary>
+<br/>
+
+```geojson
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"title":"Missouri","stroke":"#5865f2","fill":"#5865f2","fill-opacity":0.25},"geometry":{"type":"Polygon","coordinates":[[[-91.83,40.61],[-91.73,40.62],[-91.53,40.41],[-91.42,40.38],[-91.51,40.24],[-91.49,40.03],[-91.37,39.73],[-91.06,39.47],[-90.73,39.26],[-90.66,38.93],[-90.59,38.87],[-90.47,38.96],[-90.25,38.92],[-90.11,38.85],[-90.21,38.73],[-90.18,38.63],[-90.35,38.37],[-90.36,38.22],[-90.06,38.01],[-89.95,37.88],[-89.84,37.9],[-89.52,37.69],[-89.52,37.54],[-89.44,37.35],[-89.52,37.28],[-89.29,36.99],[-89.13,36.98],[-89.22,36.58],[-89.36,36.62],[-89.42,36.5],[-89.48,36.5],[-89.54,36.5],[-89.53,36.25],[-89.73,36],[-90.38,36],[-90.22,36.18],[-90.06,36.3],[-90.15,36.5],[-94.47,36.5],[-94.62,36.5],[-94.62,37],[-94.61,39.16],[-94.82,39.21],[-94.98,39.44],[-95.11,39.54],[-94.88,39.83],[-95.21,39.91],[-95.31,40],[-95.55,40.26],[-95.77,40.59],[-94.63,40.57],[-93.26,40.58],[-91.83,40.61]]]}}]}
+```
+
+</details>
+
+## Currently Playing
 
 <div align="center">
 
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31tfph3mamrlj4uch76albbptgay&redirect=true"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31tfph3mamrlj4uch76albbptgay&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true" width="350" alt="Spotify now playing"/></a>
+<a href="https://open.spotify.com/user/31tfph3mamrlj4uch76albbptgay"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31tfph3mamrlj4uch76albbptgay&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true" alt="Spotify now playing" width="350"></a>
 
-<img src="https://spotify-recently-played-readme.vercel.app/api?user=31tfph3mamrlj4uch76albbptgay&count=5&unique=true&width=600" width="600" alt="Recently played on Spotify"/>
+<img src="https://spotify-recently-played-readme.vercel.app/api?user=31tfph3mamrlj4uch76albbptgay&count=5&unique=true&width=600" alt="Recently played on Spotify" width="600">
 
-<br/><br/>
+<br/>
 
-**[rejectmodders.dev](https://rejectmodders.dev)** &nbsp;|&nbsp; **[vulnradar.dev](https://vulnradar.dev)** &nbsp;|&nbsp; **[wslatl.com](https://wslatl.com)** &nbsp;|&nbsp; **[Discord](https://discord.gg/28RuT8WsKT)**
+**[rejectmodders.dev](https://rejectmodders.dev)** &nbsp;|&nbsp; **[vulnradar.dev](https://vulnradar.dev)** &nbsp;|&nbsp; **[wslatl.com](https://wslatl.com)** &nbsp;|&nbsp; **[VulnRadar Discord](https://vulnradar.dev/discord)** &nbsp;|&nbsp; **[WSLATL Discord](https://wslatl.com/discord)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5865f2&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5865f2,100:7c3aed&height=100&section=footer" width="100%" alt=""/>
 
 </div>
