@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-writes
+  cancel-in-progress: false
+
 jobs:
   grow:
     runs-on: ubuntu-latest

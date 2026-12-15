@@ -58,6 +58,12 @@ Hobby     cop videos
 
 </div>
 
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RejectModders/RejectModders/main/dist/pet.svg"><img src="https://raw.githubusercontent.com/RejectModders/RejectModders/main/dist/pet-light.svg" alt="A pixel cat that reacts to my GitHub activity" width="100%"></picture>
+
+</div>
+
 ## Lately
 
 <!-- lately:start -->
@@ -227,6 +233,10 @@ reject = Developer()
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RejectModders&theme=tokyonight&utcOffset=-6" alt="When I commit, by hour of the day" width="400">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RejectModders&theme=tokyonight" alt="Languages by commits" width="400">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RejectModders/RejectModders/main/profile-3d-contrib/profile-night-rainbow.svg"><img src="https://raw.githubusercontent.com/RejectModders/RejectModders/main/profile-3d-contrib/profile-green-animate.svg" alt="My contributions as a 3D skyline" width="100%"></picture>
+
+<img src="https://raw.githubusercontent.com/RejectModders/RejectModders/main/output/bonsai-growth.gif" alt="A pixel-art bonsai grown from my GitHub history" width="384">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RejectModders/RejectModders/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/RejectModders/RejectModders/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%"></picture>
 
