@@ -69,14 +69,14 @@ Hobby     cop videos
 <!-- lately:start -->
 | Date | Release |
 |---|---|
-| 2026-12-26 | [VulnRadar 4.1.1](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.1.1) |
+| 2026-12-27 | [VulnRadar 4.2.5](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.5) |
+| 2026-12-27 | [rejectmodders.dev 2.2.3](https://github.com/RejectModders/rejectmodders.dev/releases/tag/v2.2.3) |
+| 2026-12-26 | [VulnRadar 4.2.4](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.4) |
+| 2026-12-26 | [VulnRadar 4.2.3](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.3) |
+| 2026-12-26 | [VulnRadar CLI 0.4.1](https://github.com/VulnRadar/vulnradar-cli/releases/tag/v0.4.1) |
+| 2026-12-26 | [ModMail bot 1.0.5](https://github.com/VulnRadar/ModMail-Bot/releases/tag/v1.0.5) |
 | 2026-12-26 | [Python SDK 4.1.0](https://github.com/VulnRadar/Python-SDK/releases/tag/v4.1.0) |
-| 2026-12-26 | [VulnRadar 4.1.0](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.1.0) |
-| 2026-12-25 | [VulnRadar 4.0.3](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.0.3) |
 | 2026-12-24 | [Browser extension 0.3.1](https://github.com/VulnRadar/vulnradar-extension/releases/tag/v0.3.1) |
-| 2026-12-24 | [VulnRadar CLI 0.4.0](https://github.com/VulnRadar/vulnradar-cli/releases/tag/v0.4.0) |
-| 2026-12-24 | [Browser extension 0.3.0](https://github.com/VulnRadar/vulnradar-extension/releases/tag/v0.3.0) |
-| 2026-12-24 | [Python SDK 4.0.0](https://github.com/VulnRadar/Python-SDK/releases/tag/v4.0.0) |
 <!-- lately:end -->
 
 ## Featured projects
