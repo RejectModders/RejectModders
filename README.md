@@ -69,14 +69,14 @@ Hobby     cop videos
 <!-- lately:start -->
 | Date | Release |
 |---|---|
-| 2026-12-31 | [VulnRadar 4.2.20](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.20) |
-| 2026-12-31 | [VulnRadar 4.2.19](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.19) |
-| 2026-12-31 | [VulnRadar 4.2.18](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.18) |
+| 2027-01-01 | [VulnRadar 4.2.26](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.26) |
+| 2027-01-01 | [VulnRadar 4.2.25](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.25) |
+| 2027-01-01 | [VulnRadar 4.2.24](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.24) |
+| 2026-12-31 | [ModMail bot 1.0.6](https://github.com/VulnRadar/ModMail-Bot/releases/tag/v1.0.6) |
 | 2026-12-31 | [rejectmodders.dev 2.3.2](https://github.com/RejectModders/rejectmodders.dev/releases/tag/v2.3.2) |
 | 2026-12-31 | [rejectmodders.dev 2.3.1](https://github.com/RejectModders/rejectmodders.dev/releases/tag/v2.3.1) |
 | 2026-12-30 | [Browser extension 0.3.2](https://github.com/VulnRadar/vulnradar-extension/releases/tag/v0.3.2) |
 | 2026-12-29 | [rejectmodders.dev 2.3.0](https://github.com/RejectModders/rejectmodders.dev/releases/tag/v2.3.0) |
-| 2026-12-27 | [Python SDK 4.2.1](https://github.com/VulnRadar/Python-SDK/releases/tag/v4.2.1) |
 <!-- lately:end -->
 
 ## Featured projects
