@@ -36,10 +36,10 @@ There's also a [browser extension](https://github.com/VulnRadar/vulnradar-extens
 <!-- lately:start -->
 | Date | Release |
 |---|---|
+| 2027-01-02 | [VulnRadar 4.3.6](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.3.6) |
+| 2027-01-02 | [VulnRadar 4.3.5](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.3.5) |
+| 2027-01-02 | [VulnRadar 4.3.4](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.3.4) |
 | 2027-01-01 | [VulnRadar CLI 0.4.2](https://github.com/VulnRadar/vulnradar-cli/releases/tag/v0.4.2) |
-| 2027-01-01 | [VulnRadar 4.2.28](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.28) |
-| 2027-01-01 | [VulnRadar 4.2.27](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.27) |
-| 2027-01-01 | [VulnRadar 4.2.26](https://github.com/VulnRadar/vulnradar.dev/releases/tag/v4.2.26) |
 | 2026-12-31 | [ModMail bot 1.0.6](https://github.com/VulnRadar/ModMail-Bot/releases/tag/v1.0.6) |
 | 2026-12-31 | [rejectmodders.dev 2.3.2](https://github.com/RejectModders/rejectmodders.dev/releases/tag/v2.3.2) |
 | 2026-12-31 | [rejectmodders.dev 2.3.1](https://github.com/RejectModders/rejectmodders.dev/releases/tag/v2.3.1) |
